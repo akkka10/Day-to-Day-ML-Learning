@@ -1,0 +1,41 @@
+x-ai/
+C:\ML-Portfolio\sentiment-analysis-ai
+sentiment-analysis-ai/
+temp/
+**/temp
+
+C:\ML-Portfolio\COMPUTER-AIDED-RECOGNITION-OF-ALZHEIMER-DISEASE
+
+COMPUTER-AIDED-RECOGNITION-OF-ALZHEIMER-DISEASE/
+
+
+# ignore all the datasests
+**/data/
+**/datasets/
+
+# blocking all the models
+**/*.pkl
+
+# virtual enviornment'
+venv/
+env/
+.env/
+.venv/
+
+# --- Jupyter Notebook Caches ---
+.ipynb_checkpoints/
+checkpoint_*.ipynb
+
+# --- IDE Configs ---
+.vscode/
+.idea/why
+
+# datsets
+*.csv
+
+# --- Python Junk ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/

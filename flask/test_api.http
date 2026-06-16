@@ -1,0 +1,21 @@
+POST http://127.0.0.1:5000/library/database/add_book
+Content-Type: application/json
+
+{
+    "title":"The Silent killer",
+    "author":"The Marveles"
+}
+
+### 
+
+DELETE http://127.0.0.1:5000/library/database/delete_book/2
+
+###
+
+PUT http://127.0.0.1:5000/library/database/update_book/1 HTTP/1.1
+Content-Type: application/json
+
+{
+    "title":"The lost Mermaind",
+    "author":"The code"
+}
